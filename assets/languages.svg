@@ -38,19 +38,19 @@
              keyTimes="0;1" keySplines="0.2 0.75 0.25 1" calcMode="spline"/>
   </rect></clipPath>
   <rect x="26" y="62" width="448" height="22" rx="6" fill="#2b3152" opacity="0.45"/>
-  <g clip-path="url(#bar1g)"><rect x="26" y="62" width="219.86" height="22" fill="#3572A5" opacity="0">
+  <g clip-path="url(#bar1g)"><rect x="26" y="62" width="219.84" height="22" fill="#3572A5" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.25s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="245.86" y="62" width="88.43" height="22" fill="#3178c6" opacity="0">
+    </rect><rect x="245.84" y="62" width="88.42" height="22" fill="#3178c6" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.31s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="334.28" y="62" width="30.09" height="22" fill="#A97BFF" opacity="0">
+    </rect><rect x="334.26" y="62" width="30.09" height="22" fill="#A97BFF" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.37s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="364.38" y="62" width="27.54" height="22" fill="#f1e05a" opacity="0">
+    </rect><rect x="364.35" y="62" width="27.54" height="22" fill="#f1e05a" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.43s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="391.92" y="62" width="21.07" height="22" fill="#b07219" opacity="0">
+    </rect><rect x="391.89" y="62" width="21.07" height="22" fill="#b07219" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.49s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="413" y="62" width="20.23" height="22" fill="#f34b7d" opacity="0">
+    </rect><rect x="412.96" y="62" width="20.23" height="22" fill="#f34b7d" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.55s" dur="0.45s" fill="freeze"/>
-    </rect><rect x="433.23" y="62" width="11.29" height="22" fill="#89e051" opacity="0">
+    </rect><rect x="433.19" y="62" width="11.33" height="22" fill="#89e051" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.61s" dur="0.45s" fill="freeze"/>
     </rect><rect x="444.52" y="62" width="8.56" height="22" fill="#00ADD8" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="0.67s" dur="0.45s" fill="freeze"/>
@@ -105,7 +105,7 @@
       <text x="277" y="155" font-size="11.5" fill="#e6ebff">Shell</text>
       <text x="474" y="155" text-anchor="end" font-size="11" fill="#a7b0d6">2.5%</text>
       <rect x="262" y="161" width="212" height="3.5" rx="1.75" fill="#2b3152" opacity="0.6"/>
-      <rect x="262" y="161" width="10.89" height="3.5" rx="1.75" fill="#89e051" opacity="0.9"
+      <rect x="262" y="161" width="10.93" height="3.5" rx="1.75" fill="#89e051" opacity="0.9"
             class="gw" style="animation-delay:0.92s;transform-origin:262px 163px"/>
     </g><g class="fu" style="animation-delay:0.89s">
       <circle cx="266" cy="184" r="4" fill="#00ADD8"/>
