@@ -46,7 +46,7 @@
   </rect>
 </g>
 <clipPath id="t16"><rect x="18" y="168" height="18" width="0"><animate attributeName="width" values="0;0;7.5;15;22.5;30;37.5;45;52.5;60;67.5;75;82.5;90;97.5;105;112.5;120;127.5;135;142.5;150;157.5;165;172.5;180;187.5;195;202.5;210;217.5;225;232.5;240;247.5;255;262.5;270" keyTimes="0;0.41419;0.4151;0.41602;0.41693;0.41784;0.41876;0.41967;0.42059;0.4215;0.42242;0.42333;0.42425;0.42516;0.42608;0.42699;0.42791;0.42882;0.42974;0.43065;0.43156;0.43248;0.43339;0.43431;0.43522;0.43614;0.43705;0.43797;0.43888;0.4398;0.44071;0.44163;0.44254;0.44346;0.44437;0.44529;0.4462;0.44711" calcMode="discrete" dur="12.03s" repeatCount="indefinite"/></rect></clipPath>
-<g clip-path="url(#t16)" font-size="12.5" xml:space="preserve"><text x="18" y="180" fill="#a7b0d6">14,750 contributions · 14-day streak</text></g>
+<g clip-path="url(#t16)" font-size="12.5" xml:space="preserve"><text x="18" y="180" fill="#a7b0d6">14,759 contributions · 15-day streak</text></g>
 <clipPath id="t17"><rect x="18" y="192" height="18" width="0"><animate attributeName="width" values="0;0;7.5;15;22.5;30;37.5;45;52.5;60;67.5;75;82.5;90;97.5;105;112.5;120;127.5;135" keyTimes="0;0.47871;0.48329;0.48786;0.49243;0.49701;0.50158;0.50615;0.51073;0.5153;0.51987;0.52445;0.52902;0.53359;0.53817;0.54274;0.54731;0.55189;0.55646;0.56103" calcMode="discrete" dur="12.03s" repeatCount="indefinite"/></rect></clipPath>
 <g clip-path="url(#t17)" font-size="12.5" xml:space="preserve"><text x="18" y="204" fill="#4FE0B0">$</text><text x="33" y="204" fill="#e6ebff">ls ~/side-quests</text></g>
 <g opacity="0">
